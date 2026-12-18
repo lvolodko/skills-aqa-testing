@@ -1,4 +1,4 @@
-# fresh-tools-skills
+# aqa-skills
 
 Набор [Claude Code](https://claude.com/claude-code)-скиллов по тестированию и QA: от теории
 и техник тест-дизайна до написания e2e-автотестов на Go (testo + qaravai) и ревью
